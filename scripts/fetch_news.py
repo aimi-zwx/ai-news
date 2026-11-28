@@ -104,10 +104,13 @@ def parse_feed(feed, now):
         body = title + " " + clean(raw, 400)
         if feed.get("filter") and not hit(body, CFG["tech_keywords"]):
             continue
+        summary = clean(text_of(e, "description", "summary", "encoded", "content") or title)
         out.append({
             "id": hashlib.sha1(url.encode()).hexdigest()[:12],
             "title": title,
-            "summary": clean(text_of(e, "description", "summary", "encoded", "content") or title),
+            "summary": summary,
+            # 更长的整理正文，供站内阅读弹窗展示（旧数据没有该字段时前端会回退到 summary）
+            "body": clean(raw or title, 600),
             "url": url,
             "source": feed["name"],
             "category": classify(body),

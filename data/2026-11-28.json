@@ -1,326 +1,50 @@
 {
  "date": "2026-11-28",
- "digest": "当天共收录 32 条新闻，主要集中在：芯片硬件 11 条、大模型 10 条、手机数码 7 条。",
+ "digest": "当天共收录 4 条新闻，主要集中在：手机数码 1 条、大模型 1 条、芯片硬件 1 条。",
  "articles": [
   {
-   "id": "2259216fc5dd",
-   "title": "《黑神话：悟空》制作人冯骥：从四年前开始，AI 可能已经逐渐控制了世界",
-   "summary": "IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文，全文约 8000 字。文章发出后…",
-   "url": "https://www.ithome.com/1/033/945.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/39a357ec-9e5c-4b97-9f2d-44f41c929569.png?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T17:58+08:00"
-  },
-  {
-   "id": "b3694ab54006",
-   "title": "世界最高输电铁塔在江苏首次开展检修，外骨骼机器人辅助极限作业",
-   "summary": "IT之家 11 月 28 日消息，11 月 28 日，位于江苏的 500 千伏凤城至梅里长江大跨越工程开展首次人工走线检修，外骨骼机器人首次投入这项高空作业。 据央视新闻报道，该工程是国内规模最大的超高压跨江输变电工程…",
-   "url": "https://www.ithome.com/1/033/942.htm",
-   "source": "IT之家",
-   "category": "行业动态",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/91f6c691-cb85-43df-b840-bb5a7b012225.png",
-   "time": "2026-11-28T17:45+08:00"
-  },
-  {
-   "id": "6fb92a20292e",
-   "title": "消息称华星 / 天马 / 京东方 / 维信诺都在测试 240Hz 超高刷，最高 2K+240Hz",
-   "summary": "IT之家 11 月 28 日消息，博主 @数码闲聊站 今日爆料称，国产屏还是更激进，华星 / 天马 / 京东方 / 维信诺都在测试 240Hz 超高刷，最高 2K+240Hz，子系下一代旗舰应该能见到。 早在上个月，该…",
-   "url": "https://www.ithome.com/1/033/933.htm",
-   "source": "IT之家",
-   "category": "手机数码",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/547b0359-9565-45c7-a175-484b661c523f.png",
-   "time": "2026-11-28T17:22+08:00"
-  },
-  {
-   "id": "e51ad9174a8c",
-   "title": "岚图汽车 CEO 蒋焘：明年车市依然严峻，战略从“以量为主”转向“量利双衡”",
-   "summary": "IT之家 11 月 28 日消息，据界面新闻报道，在 2026 广州车展上，岚图汽车 CEO 蒋焘表示，今年国内车市下滑明显， 业界对明年全年的预期相对保守 。 受补贴退坡影响，明年一季度或有部分需求提前释放；海外出口…",
-   "url": "https://www.ithome.com/1/033/931.htm",
-   "source": "IT之家",
+   "id": "demo01",
+   "title": "小米 17 Ultra 影像规格曝光：一英寸大底 + 2 亿像素长焦",
+   "summary": "爆料称新机将搭载一英寸主摄与潜望长焦，预计明年一季度发布。",
+   "body": "据供应链爆料，小米下一代影像旗舰将采用一英寸大底主摄，配合 2 亿像素潜望式长焦，支持可变光圈。屏幕升级为 2K 全等深微曲屏，搭载下一代骁龙平台。发布时间预计在明年一季度，定位依然是影像与性能的双重旗舰。",
+   "url": "https://example.com/1",
+   "source": "爱范儿",
    "category": "手机数码",
    "image": "",
-   "time": "2026-11-28T17:18+08:00"
+   "time": "2026-11-28T09:30"
   },
   {
-   "id": "6821e4c1560b",
-   "title": "999 → 789 元：苹果 AirPods 5 降噪耳机京东久违发车",
-   "summary": "今日京东自营 AirPods 大促加码，AirPods 5 支持主动降噪，官方定价 999 元，长续航 + 无线充电盒版定价 1149 元。 今日 PLUS 国补后低至 789 元起，此优惠限账号： 京东 Apple…",
-   "url": "https://www.ithome.com/1/033/930.htm",
-   "source": "IT之家",
-   "category": "手机数码",
-   "image": "https://img14.360buyimg.com/pop/jfs/t1/508991/23/5637/15808/6aa1af6bF62a0b555/00833203207564db.jpg",
-   "time": "2026-11-28T17:15+08:00"
-  },
-  {
-   "id": "92ec887cde66",
-   "title": "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
-   "summary": "IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会今日在南京举行。此次大会上，上海海思重点介绍了基于开源鸿蒙构建的统一 OS 平台 —— Hi-OHOS 。 官方表示，重构百亿 IoT 终端，需要一套系统原生…",
-   "url": "https://www.ithome.com/1/033/928.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/db055532-caf4-48a4-a672-352ae93736fe.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T17:05+08:00"
-  },
-  {
-   "id": "bf4da12d37c4",
-   "title": "《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？",
-   "summary": "IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引…",
-   "url": "https://www.ithome.com/1/033/927.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/8b76104d-a30f-44fd-b111-f549e9ff62e2.png",
-   "time": "2026-11-28T16:54+08:00"
-  },
-  {
-   "id": "8d94a034a9b2",
-   "title": "上汽乘用车副总经理张亮：荣威大概率不会再有 10 万以下的车，成本太低产品很难做好",
-   "summary": "IT之家 11 月 28 日消息，据“麻辣车评官方微博”消息，2026 年广州车展上，上汽乘用车副总经理、销售公司总经理张亮在接受媒体采访时表示， 荣威极大可能不会再有 10 万元以下的车 。 张亮表示，所谓荣威“家越…",
-   "url": "https://www.ithome.com/1/033/922.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/5ba994bb-6ba3-4b95-90b3-d7bf794a4efe.jpg",
-   "time": "2026-11-28T16:42+08:00"
-  },
-  {
-   "id": "c87006df38d2",
-   "title": "首销 499 → 329 元：荣耀 Earbuds 耳夹耳机新低，Hi-Res 金标音质",
-   "summary": "荣耀 Earbuds 耳夹式耳机于 11 月 23 日正式发布，其拥有 Hi-Res 金标音质、约 40 小时综合续航。 官方建议零售价 499 元，今日叠加国补后仅需 339 元破冰新低。 评价返 10 元 E 卡，…",
-   "url": "https://www.ithome.com/1/033/921.htm",
-   "source": "IT之家",
-   "category": "手机数码",
-   "image": "https://img14.360buyimg.com/pop/jfs/t1/572091/12/12104/53444/6afadbdbF0dbda3e8/0083320320f9366e.png",
-   "time": "2026-11-28T16:38+08:00"
-  },
-  {
-   "id": "d645866123d7",
-   "title": "南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家",
-   "summary": "IT之家 11 月 28 日消息，《科创板日报》今日报道，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028 年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、…",
-   "url": "https://www.ithome.com/1/033/920.htm",
-   "source": "IT之家",
-   "category": "开源工具",
-   "image": "",
-   "time": "2026-11-28T16:15+08:00"
-  },
-  {
-   "id": "67c64c17df6a",
-   "title": "全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开",
-   "summary": "IT之家 11 月 28 日消息， 特斯拉 11 月 22 日宣布在美国市场推出 FSD v15 ，并向早期体验计划（EAP）成员推送首批版本。本次更新对安全关键场景的处理能力宣称提升了 25 倍，同时带来了全新可视化…",
-   "url": "https://www.ithome.com/1/033/919.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/b4dbc433-5dc6-423b-b6a2-325b92037ab1.png?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T16:08+08:00"
-  },
-  {
-   "id": "e10902139dfa",
-   "title": "雅砻江公司与华为获联合国“全球可持续工业 AI 解决方案奖”，方案落地于全球最大水光互补电站",
-   "summary": "IT之家 11 月 28 日消息，据华为数字能源分享，在联合国工业发展组织 60 周年纪念活动期间，雅砻江流域水电开发有限公司（简称“雅砻江公司”）与华为联合打造的“AI 赋能绿色能源方案”荣获“2026 年全球可持续…",
-   "url": "https://www.ithome.com/1/033/914.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/2b5e2452-a426-45df-a71b-5d62e7c9f364.png",
-   "time": "2026-11-28T15:52+08:00"
-  },
-  {
-   "id": "fdf827739455",
-   "title": "上汽荣威家越 07 大定锁单突破 3.5 万台，全系搭载豆包座舱助手",
-   "summary": "IT之家 11 月 28 日消息，上汽荣威今日宣布，家越 07 大定锁单突破 35,000 台，全系搭载豆包座舱助手。 据IT之家此前报道，家越 07 于 10 月 23 日上市，限时权益价 11.98 万元起；家越…",
-   "url": "https://www.ithome.com/1/033/913.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/e6f94125-599e-4f21-9b05-ebf296e3b868.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T15:51+08:00"
-  },
-  {
-   "id": "d6b1e82cb9c1",
-   "title": "何小鹏：机器人交付后，预计首年实现良好盈利",
-   "summary": "IT之家 11 月 28 日消息，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中谈到了小鹏机器人。他表示，机器人作为小鹏的生态产品， 交付后首年预计实现良好盈利 。技术上，机器人产品 IRON 已实现…",
-   "url": "https://www.ithome.com/1/033/912.htm",
-   "source": "IT之家",
-   "category": "行业动态",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/c437f932-b7aa-4ae9-97c3-1a2b60e59e38.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T15:43+08:00"
-  },
-  {
-   "id": "f653d60a8365",
-   "title": "长城皮卡 300 万全球用户大会明日举行，27 款长城山海炮亮相发布",
-   "summary": "IT之家 11 月 28 日消息，长城炮今日宣布，长城皮卡 300 万全球用户大会暨 27 款长城山海炮亮相发布将于 11 月 29 日广州车展举行。 该车此前已经完成了工信部申报，整体设计基本延续在售车型，外观采用黑…",
-   "url": "https://www.ithome.com/1/033/911.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/c57aec22-0f22-474e-b136-bf88d092eded.jpg",
-   "time": "2026-11-28T15:38+08:00"
-  },
-  {
-   "id": "2dc49a10c8e2",
-   "title": "马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力",
-   "summary": "IT之家 11 月 28 日消息，马斯克在 X 上透露，目前尚不确定哪家客户会采购更多算力， 但谷歌已表示有兴趣从 SpaceX 租用更多算力 。 马斯克表示，面向高带宽训练配置的大规模连续算力集群，其租赁价格正在走高…",
-   "url": "https://www.ithome.com/1/033/898.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/69d21dff-421a-4940-aea2-d9f8ec4ee62c.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T15:31+08:00"
-  },
-  {
-   "id": "9f241d4c4791",
-   "title": "华为 HarmonyOS 7 系统 AI 快捷栏逐步放量，8GB 内存手机、折叠屏、平板均在支持范围内",
-   "summary": "IT之家 11 月 28 日消息，华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能…",
-   "url": "https://www.ithome.com/1/033/890.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/286c0b34-3d9e-4817-9da9-134cec985daf.jpg",
-   "time": "2026-11-28T15:26+08:00"
-  },
-  {
-   "id": "d1fa49c5ecfd",
-   "title": "俄罗斯 AI 模型续写果戈理《死魂灵》第二卷，读者反应不一",
-   "summary": "IT之家 11 月 28 日消息，1852 年，俄国作家尼古拉 · 果戈理因精神崩溃，将未完成的小说《死魂灵》部分手稿投入火中，几天之后，果戈理与世长辞。《死魂灵》至今仍被视为俄罗斯文学杰作，但果戈理始终没能完成全书。…",
-   "url": "https://www.ithome.com/1/033/875.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/2c3eab3b-a64d-4ebc-82ef-8869d92ab97d.png",
-   "time": "2026-11-28T15:17+08:00"
-  },
-  {
-   "id": "17a54846c656",
-   "title": "一加 Turbo 6Xs 手机上架官网：天玑 7360 SUPER 处理器，1999 元",
-   "summary": "IT之家 11 月 28 日消息，一加 Turbo 6Xs 手机现已在 OPPO 官网上架，搭载天玑 7360 SUPER 处理器，仅提供 6GB+256GB 一个版本，售价 1999 元。 IT之家从官方数据获悉，该…",
-   "url": "https://www.ithome.com/1/033/865.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/f8b8e02f-bc87-473e-9f6c-e1edc126510f.png",
-   "time": "2026-11-28T15:08+08:00"
-  },
-  {
-   "id": "55a9af5cddfe",
-   "title": "别克至境 E7 上市 6 个月交付突破 4 万台刷新纪录，推出全新车色“墨竹青”",
-   "summary": "IT之家 11 月 28 日消息，别克今日宣布，至境 E7 上市 6 个月，4 万用户里程碑达成，刷新中高端合资新能源交付纪录。 IT之家注意到，官方还推出了全新车色「墨竹青」， 限时置换价 14.19 万元起 。 9…",
-   "url": "https://www.ithome.com/1/033/855.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/7a7ee858-aa17-4ac4-b8ba-43fcb8f4c462.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T14:55+08:00"
-  },
-  {
-   "id": "2fe37666530d",
-   "title": "长安 NEVO X 概念车官宣 12 月 1 日全球首秀，2026 泰国国际车展正式亮相",
-   "summary": "IT之家 11 月 28 日消息，长安汽车今日宣布，旗下 NEVO X 概念车将于 12 月 1 日在 2026 泰国国际车展全球首秀，并放出了一张 AI 海报，官方公布的主题为“光蕴未来，天枢启新”。 IT之家注：2…",
-   "url": "https://www.ithome.com/1/033/850.htm",
-   "source": "IT之家",
-   "category": "大模型",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/5f158667-9664-437f-bd97-8e4bc1a06934.png",
-   "time": "2026-11-28T14:42+08:00"
-  },
-  {
-   "id": "3329f20dfd36",
-   "title": "消息称华为 Mate 90 系列手机实时激活销量已破 100 万",
-   "summary": "IT之家 11 月 28 日消息，博主 @数码闲聊站 今日爆料，华为 Mate 90 系列，实时激活销量已破 100 万 。 博主称 Mate 90 系列是 今年下半年唯二 达成百万激活的国产旗舰机。 IT之家注意到，…",
-   "url": "https://www.ithome.com/1/033/849.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/b6d0c927-ab84-47a9-97de-52a94ea65597.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T14:41+08:00"
-  },
-  {
-   "id": "fe8fe311ef41",
-   "title": "北京现代全新库斯途亮相广州车展：尝鲜价 18.99 万元起，27 英寸连屏 + 8295 芯片",
-   "summary": "IT之家 11 月 28 日消息，在 2026 广州车展现场，北京现代中期改款库斯途正式亮相，并公布尝鲜价 18.99 万元起。 新车定位中大型 MPV，本次改款未改动整车基础架构，调整集中在外观细节、内饰布局与配置层…",
-   "url": "https://www.ithome.com/1/033/845.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/d37681d9-7ff4-4623-bce3-09f8c989c8b5.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T14:31+08:00"
-  },
-  {
-   "id": "bd3485c91ebb",
-   "title": "2027 款长城坦克 400 家族上市：24.98 万元起，新增 VLA 辅助驾驶大模型",
-   "summary": "IT之家 11 月 28 日消息，长城汽车 2027 款坦克 400 家族今日在 2026 广州车展上正式上市，共推出 5 款车型，售价区间为 24.98 万至 31.98 万元。 新车提供汽油、柴油、Hi4-T 和…",
-   "url": "https://www.ithome.com/1/033/843.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/f2572bfc-89e8-466b-bdbe-e09e36305428.jpg",
-   "time": "2026-11-28T14:25+08:00"
-  },
-  {
-   "id": "1d17e03a65e6",
-   "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-   "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-   "url": "https://www.qbitai.com/2026/11/513428.html",
+   "id": "demo02",
+   "title": "DeepSeek 开源新版推理模型，数学与代码能力大幅提升",
+   "summary": "新模型在多项基准测试中超越上代，开源权重可商用。",
+   "body": "DeepSeek 发布了新一代开源推理模型，采用全新的强化学习训练管线，在数学推理、代码生成等基准上较上代提升明显。模型权重以宽松许可证开源，社区已经可以在本地部署体验，端侧量化版本也在同步推进中。",
+   "url": "https://example.com/2",
    "source": "量子位",
-   "category": "开源工具",
-   "image": "",
-   "time": "2026-11-28T13:54+08:00"
-  },
-  {
-   "id": "997cebe7aa57",
-   "title": "英特尔 Gaudi2 加速卡逆袭：软件优化后部分 AI 性能超英伟达 H100",
-   "summary": "IT之家 11 月 28 日消息，Standard Kernel 公司于 11 月 18 日发布博文，通过优化英特尔 Gaudi2 加速器， 让其在特定 AI 推理任务中超过了英伟达 H100。 IT之家注：Gaudi…",
-   "url": "https://www.ithome.com/1/033/841.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/ac6ff161-183c-4afc-b547-922649ad1f6b.png",
-   "time": "2026-11-28T13:49+08:00"
-  },
-  {
-   "id": "7bd468faa70b",
-   "title": "广电总局通报网络视听治理典型案例：侵权盗版、低俗微短剧、AI 魔改三类问题被点名",
-   "summary": "IT之家 11 月 28 日消息，国家广播电视总局今日通报网络视听节目不良传播行为专项治理典型案例，快手、抖音、爱奇艺、百度网盘、微博、哔哩哔哩、红果短剧、微信、腾讯等平台均出现在处置名单中。 通报称，今年以来广电总局…",
-   "url": "https://www.ithome.com/1/033/840.htm",
-   "source": "IT之家",
    "category": "大模型",
    "image": "",
-   "time": "2026-11-28T13:39+08:00"
+   "time": "2026-11-28T08:10"
   },
   {
-   "id": "816a42b9afcf",
-   "title": "不眠不休的芯片设计师：台积电推出 ADK 套件，用 AI 设计下一代芯片",
-   "summary": "IT之家 11 月 28 日消息，科技媒体 Tom's Hardware 昨日（11 月 27 日）报道， 本周在慕尼黑举行的 2026 年欧洲 OIP 生态系统研讨会上，台积电首次公开了 AI 设计套件（AI Des…",
-   "url": "https://www.ithome.com/1/033/838.htm",
+   "id": "demo03",
+   "title": "英伟达下一代消费级显卡曝光：显存带宽显著提升",
+   "summary": "新架构显卡预计 CES 发布，能效比改进明显。",
+   "body": "曝料信息显示，英伟达下一代消费级显卡将采用新架构，显存带宽大幅提升，能效比改善明显。首发SKU预计在CES亮相，三月中旬正式开售，竞品也在同期准备对标产品。",
+   "url": "https://example.com/3",
    "source": "IT之家",
    "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/8dcf40af-ff0e-4c79-90a9-a0dd289d31b8.png",
-   "time": "2026-11-28T13:35+08:00"
-  },
-  {
-   "id": "8bfb04d52a52",
-   "title": "美国 ITC 认定三星侵犯日企 Maxell 相机专利，Galaxy S25 系列在美或遭进口禁令",
-   "summary": "IT之家 11 月 28 日消息，三星 Galaxy S25 系列及部分 Galaxy 平板电脑或将在美国遭遇进口禁令。美国国际贸易委员会（ITC）最新认定，三星 侵犯了日本 Maxell 公司的相机技术专利 。 当地…",
-   "url": "https://www.ithome.com/1/033/836.htm",
-   "source": "IT之家",
-   "category": "手机数码",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/4/6083377d-0e87-4f89-8ef8-cfc4126fc242.jpg?x-bce-process=image/format,f_auto",
-   "time": "2026-11-28T13:29+08:00"
-  },
-  {
-   "id": "4b146c857e6f",
-   "title": "英伟达掏 2.9 亿美元，了结历时 8 年的挖矿显卡官司",
-   "summary": "IT之家 11 月 28 日消息，科技媒体 Tom's Hardware 昨日（11 月 27 日）发布博文， 报道称英伟达同意支付 2.9 亿美元 （IT之家注：现汇率约合 19.35 亿元人民币） 和解金，以了结一…",
-   "url": "https://www.ithome.com/1/033/835.htm",
-   "source": "IT之家",
-   "category": "芯片硬件",
-   "image": "https://img.ithome.com/newsuploadfiles/2026/11/b17540e4-510b-4b02-a173-69e2a6feb656.jpg",
-   "time": "2026-11-28T13:20+08:00"
-  },
-  {
-   "id": "beb93503636b",
-   "title": "小米 18 标准版开放预约，预计下周官宣预热",
-   "summary": "IT之家 11 月 28 日消息，小米官方今日已经在小米商城、京东、天猫等平台开启小米 18 标准版（M261DB）的预约活动，但未透露任何有价值信息。结合此前爆料，小米 18 标准版预计在 12 月发布，有望在下周官…",
-   "url": "https://www.ithome.com/1/033/834.htm",
-   "source": "IT之家",
-   "category": "手机数码",
-   "image": "https://img10.360buyimg.com/pcpubliccms/s1440x1440_jfs/t1/575921/35/10876/29534/6afebc13F493131ba/0083320320fe13d1.jpg",
-   "time": "2026-11-28T13:13+08:00"
-  },
-  {
-   "id": "519cd9cd0c01",
-   "title": "「黑五」值得买：不容错过的数码硬件优惠",
-   "summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
-   "url": "https://sspai.com/post/119651",
-   "source": "少数派",
-   "category": "手机数码",
    "image": "",
-   "time": "2026-11-28T11:30+08:00"
+   "time": "2026-11-28T07:45"
+  },
+  {
+   "id": "demo04",
+   "title": "开源社区推出本地语音助手，可完全离线运行",
+   "summary": "基于端侧语音模型，无需联网即可完成唤醒与对话。",
+   "body": "一个新的开源项目将唤醒词检测、语音识别与对话模型整合到本地运行，全程无需联网。项目提供树莓派与普通 PC 的部署脚本，privacy 友好，上线三天已收获数千星标。",
+   "url": "https://example.com/4",
+   "source": "少数派",
+   "category": "开源工具",
+   "image": "",
+   "time": "2026-11-27T20:05"
   }
  ]
 }

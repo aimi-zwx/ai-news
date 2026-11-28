@@ -3,16 +3,18 @@
   "feeds": [
     {"name": "机器之心", "url": "https://www.jiqizhixin.com/rss", "filter": false},
     {"name": "量子位", "url": "https://www.qbitai.com/feed", "filter": false},
+    {"name": "爱范儿", "url": "https://www.ifanr.com/feed", "filter": true},
+    {"name": "雷锋网", "url": "https://www.leiphone.com/feed", "filter": true},
     {"name": "36氪", "url": "https://36kr.com/feed", "filter": true},
     {"name": "IT之家", "url": "https://www.ithome.com/rss/", "filter": true},
     {"name": "少数派", "url": "https://sspai.com/feed", "filter": true}
   ],
-  "tech_keywords": ["AI", "人工智能", "大模型", "模型", "芯片", "算力", "GPU", "智能体", "机器人", "开源", "手机", "处理器", "数码", "笔记本", "OpenAI", "DeepSeek", "英伟达", "算法", "自动驾驶", "Agent", "GPT", "Claude", "Gemini", "LLM", "平板", "耳机", "相机", "显卡", "操作系统"],
+  "tech_keywords": ["AI", "人工智能", "大模型", "模型", "芯片", "算力", "GPU", "智能体", "机器人", "开源", "手机", "处理器", "数码", "笔记本", "OpenAI", "DeepSeek", "英伟达", "算法", "自动驾驶", "Agent", "GPT", "Claude", "Gemini", "LLM", "平板", "耳机", "相机", "显卡", "操作系统", "iPhone", "华为", "小米", "影像", "折叠屏", "智能眼镜", "AR", "VR", "穿戴"],
   "categories": {
+    "手机数码": ["手机", "笔记本", "平板", "耳机", "手表", "相机", "数码", "iPhone", "安卓", "穿戴", "华为", "小米", "影像", "折叠屏", "智能眼镜", "充电", "屏幕", "影像"],
+    "大模型": ["大模型", "模型", "GPT", "LLM", "智能体", "Agent", "多模态", "DeepSeek", "OpenAI", "Claude", "Gemini", "AI"],
     "芯片硬件": ["芯片", "处理器", "GPU", "NPU", "算力", "显卡", "内存", "半导体", "英伟达", "骁龙", "封装"],
-    "手机数码": ["手机", "笔记本", "平板", "耳机", "手表", "相机", "数码", "iPhone", "安卓", "穿戴"],
-    "开源工具": ["开源", "GitHub", "框架", "插件", "SDK", "API", "工具", "编程", "代码"],
-    "大模型": ["大模型", "模型", "GPT", "LLM", "智能体", "Agent", "多模态", "DeepSeek", "OpenAI", "Claude", "Gemini", "AI"]
+    "开源工具": ["开源", "GitHub", "框架", "插件", "SDK", "API", "工具", "编程", "代码"]
   },
   "default_category": "行业动态"
 }
