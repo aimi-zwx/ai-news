@@ -1,0 +1,17 @@
+[
+ {"name":"ollama/ollama","tag":"AI","desc":"在本地一条命令运行各类开源大模型，支持 macOS、Windows 和 Linux。"},
+ {"name":"ggml-org/llama.cpp","tag":"AI","desc":"用 C/C++ 实现的轻量推理引擎，能在普通电脑甚至手机上跑量化后的模型。"},
+ {"name":"open-webui/open-webui","tag":"AI","desc":"自托管的聊天界面，可对接 Ollama 和兼容 OpenAI 接口的服务。"},
+ {"name":"langgenius/dify","tag":"AI","desc":"可视化搭建大模型应用与工作流的开源平台，内置知识库与智能体功能。"},
+ {"name":"microsoft/markitdown","tag":"AI","desc":"把 PDF、Word、Excel、PPT 等文件转成 Markdown，方便喂给大模型。"},
+ {"name":"comfyanonymous/ComfyUI","tag":"AI","desc":"用节点连线方式搭建图像与视频生成流程，扩展插件很丰富。"},
+ {"name":"n8n-io/n8n","tag":"自动化","desc":"可视化工作流自动化工具，能把各种服务和 AI 步骤串起来。"},
+ {"name":"browser-use/browser-use","tag":"AI","desc":"让大模型像人一样操作浏览器，适合做网页自动化智能体。"},
+ {"name":"firecrawl/firecrawl","tag":"AI","desc":"把网站抓取并整理成干净的 Markdown 或结构化数据，方便做检索增强。"},
+ {"name":"unslothai/unsloth","tag":"AI","desc":"降低显存占用、加快速度的微调工具，适合个人显卡训练模型。"},
+ {"name":"Stirling-Tools/Stirling-PDF","tag":"工具","desc":"自托管的 PDF 工具箱，合并、拆分、转换、压缩都能在本地完成。"},
+ {"name":"astral-sh/uv","tag":"工具","desc":"用 Rust 写的 Python 包与环境管理工具，安装依赖速度很快。"},
+ {"name":"immich-app/immich","tag":"工具","desc":"自托管的照片与视频备份方案，体验接近商业相册应用。"},
+ {"name":"paperless-ngx/paperless-ngx","tag":"工具","desc":"把纸质文件扫描成可搜索的电子档案，并自动分类打标签。"},
+ {"name":"junegunn/fzf","tag":"工具","desc":"命令行里的模糊查找神器，可用来搜文件、历史命令和 Git 记录。"}
+]
