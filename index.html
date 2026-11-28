@@ -8,23 +8,25 @@
 </head>
 <body>
 <header class="top">
-  <div>
+  <div class="wrap">
     <h1>每日 AI 数码简报</h1>
     <p id="updated">每天自动汇总中文科技媒体的 AI 与数码新闻</p>
   </div>
   <button id="theme">切换深色</button>
 </header>
-<nav id="rail" class="rail"></nav>
-<div class="bar">
-  <nav id="cats" class="chips"></nav>
-  <div class="tools">
-    <input id="q" type="search" placeholder="搜索新闻…">
-    <select id="src"><option value="全部">全部来源</option></select>
+<div class="wrap">
+  <nav id="rail" class="rail"></nav>
+  <div class="bar">
+    <nav id="cats" class="chips"></nav>
+    <div class="tools">
+      <input id="q" type="search" placeholder="搜索新闻…">
+      <select id="src"><option value="全部">全部来源</option></select>
+    </div>
   </div>
+  <main><div id="feed"><p class="loading">加载中…</p></div></main>
 </div>
-<main><div id="feed"><p class="loading">加载中…</p></div></main>
 <div id="reader" hidden></div>
-<footer>点击卡片即可在页内阅读整理好的内容，"查看原文"可跳转到原站。新闻版权归原站所有。收藏和已读只保存在你当前浏览器里。</footer>
+<footer>点击条目即可在页内阅读整理好的内容，"查看原文"可跳转到原站。新闻版权归原站所有。收藏和已读只保存在你当前浏览器里。</footer>
 <script src="app.js"></script>
 </body>
 </html>

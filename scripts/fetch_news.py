@@ -102,6 +102,9 @@ def parse_feed(feed, now):
         if now - when > timedelta(days=CFG["max_age_days"]):
             continue
         body = title + " " + clean(raw, 400)
+        # 排除词对全部来源生效：命中则直接丢弃（如车展、车型类内容）
+        if CFG.get("exclude_keywords") and hit(body, CFG["exclude_keywords"]):
+            continue
         if feed.get("filter") and not hit(body, CFG["tech_keywords"]):
             continue
         summary = clean(text_of(e, "description", "summary", "encoded", "content") or title)
