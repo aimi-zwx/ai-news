@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-01",
+ "digest": "当天共收录 2 条新闻，主要集中在：大模型 1 条、手机数码 1 条。",
+ "articles": [
+  {
+   "id": "9bba314b1ebb",
+   "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+   "summary": "「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "body": "AI 行业最激进的两家公司，罕见地在同一天讨论起了如何限制 AI 的发展速度。 就在刚刚，Anthropic CEO Dario Amodei 发表长文《We Must Pace the Frontier, Part 2》，提出五项针对前沿 AI 的立法原则，呼吁限制 AI 递归自我改进的速度，并赋予监管机构叫停前沿模型训练的权力。 更令人意外的是，Anthropic 已经主动将下一代模型的预训练从今年 11 月推迟至明年 1 月，至少延后六周，并计划将超过 100 名技术人员从模型能力研发调往安全相关项目。 同一天，OpenAI CEO Sam Altman 和总裁 Greg Brockman 也联合发表了一篇题为《人类必须掌控未来》的文章，呼吁 AI 公司共同制定超级智能的安全标准，限制超级智能相对于人类的智能水平。 Altman 随后在 X 上写道，「我热爱技术，也热爱技术加速，但我更爱人类。」 从争相刷新智能上限，到公开讨论如何限制智能上限，两家公司究竟在担心什么？ Anthropic 主动给下一代 Claude 踩刹车 距离 Anthropic 创下历史性 IPO 纪录，还不到两周时间。 对于手握大量新增资本、正与 OpenAI 和谷歌争夺技术领先地位的公司而言，主动推迟下一代旗舰模型的训练，显然是一个代价不小的决定。 Amodei 透露，此次延期主要是为了加强模型权重…",
+   "url": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "大模型",
+   "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/16.jpg",
+   "time": "2026-12-01T06:16+08:00"
+  },
+  {
+   "id": "bb2c734c726a",
+   "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售",
+   "summary": "IT之家 12 月 1 日消息，华为首款鸿蒙台式机 —— 华为擎云 HM650 系列今日 0 点正式开售，IT之家汇总价格如下： 华为擎云 HM650 10 核麒麟 X90、16GB 内存、512GB SSD：7199…",
+   "body": "IT之家 12 月 1 日消息，华为首款鸿蒙台式机 —— 华为擎云 HM650 系列今日 0 点正式开售，IT之家汇总价格如下： 华为擎云 HM650 10 核麒麟 X90、16GB 内存、512GB SSD：7199 元 10 核麒麟 X90、16GB 内存、512GB SSD、自带 WiFi：7399 元 10 核麒麟 X90、24GB 内存、512GB SSD + 2TB HDD、自带 WiFi：10499 元 华为擎云 HM650g 8 核麒麟 X90、16GB 内存、512GB SSD：6899 元 8 核麒麟 X90、16GB 内存、256GB SSD + 1TB HDD：7099 元 8 核麒麟 X90、16GB 内存、512GB SSD + 1TB HDD：7699 元 华为擎云 HM650g 高能版 10 核麒麟 X90、16GB 内存、512GB SSD：7199 元 京东 华为擎云 HM650 麒麟 X90 10 核 24GB 512GB SSD+2TB HDD WIFI 鸿蒙系统 10499 元 直达链接 京东 华为擎云 HM650g 麒麟 X90 8 核 16GB 512GB SSD 鸿蒙系统 有线键鼠 6899 元 直达链接 京东 华为擎云 HM650g 高能版 麒麟 X90 10 核 16GB 512GB SSD 鸿蒙系统 键鼠 7199 元 直达链…",
+   "url": "https://www.ithome.com/1/034/752.htm",
+   "source": "IT之家",
+   "category": "手机数码",
+   "image": "https://img.ithome.com/newsuploadfiles/2026/11/ed36102d-957d-4704-8e98-70b71efbccab.jpg",
+   "time": "2026-12-01T00:00+08:00"
+  }
+ ]
+}
