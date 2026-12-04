@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "digest": "当天共收录 60 条新闻，主要集中在：手机数码 31 条、大模型 21 条、芯片硬件 3 条。",
+ "digest": "当天共收录 62 条新闻，主要集中在：手机数码 31 条、大模型 23 条、芯片硬件 3 条。",
  "articles": [
   {
    "id": "e9b1554788ab",
@@ -232,6 +232,28 @@
    "category": "手机数码",
    "image": "https://img.ithome.com/newsuploadfiles/2026/12/4d4f4b39-ddcf-40b6-a980-a8e997c006e7.png",
    "time": "2026-12-03T21:43+08:00"
+  },
+  {
+   "id": "7d7be1632475",
+   "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+   "summary": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+   "body": "",
+   "url": "https://www.qbitai.com/2026/12/514860.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-03T21:41+08:00"
+  },
+  {
+   "id": "06bbda4d4c78",
+   "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+   "summary": "奇点真的存在",
+   "body": "奇点真的存在",
+   "url": "https://www.qbitai.com/2026/12/514845.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-03T21:39+08:00"
   },
   {
    "id": "831de1fa6f13",
