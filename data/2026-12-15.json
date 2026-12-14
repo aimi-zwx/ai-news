@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-15",
+ "digest": "当天共收录 8 条新闻，主要集中在：手机数码 5 条、行业动态 3 条。",
+ "articles": [
+  {
+   "id": "1d30d9eddddb",
+   "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+   "summary": "一个 DeepSeek 已经足够让世界惊讶，而中国 AI 更大的想象空间，在于源源不断地创造出比今天的 DeepSeek 更强大的模型。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时…",
+   "body": "距离上一次版本更新不到两个月，DeepSeek 又带着新模型回来了，而这一次，值得关注的还有参与训练的国产 AI 芯片。 就在刚刚，DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214，采用英伟达和华为昇腾 950DT 联合训练，官方网页端、App 与 API 均已同步更新，模型权重也已在 Hugging Face 和魔搭社区开放下载。 图｜ https://api-docs.deepseek.com/zh-cn/updates/ 新模型支持 100 万 Token 上下文，最大输出长度为 384K，支持图像理解，兼容 OpenAI 和 Anthropic 的 API 格式，调用方式和价格均保持不变。 空闲时段，每百万 Token 的缓存命中输入价格低至 0.02 元，缓存未命中输入价格为 1 元，输出价格为 4 元，高峰时段价格翻倍，并发限制达到 2500，是自家 Pro 模型的 5 倍。 上下滑动查看更多内容 延续此前的开源策略，DeepSeek 此次也同步开放了新模型的权重，感兴趣的开发者可以自行下载部署。 模型权重下载地址 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 本次更新主要集中在任务执行效率、自主电脑操作、许愿式编程，以及模型递归自我改进四个方面。其中，最值得普…",
+   "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "手机数码",
+   "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg",
+   "time": "2026-12-15T06:52+08:00"
+  },
+  {
+   "id": "b3af223f738d",
+   "title": "微软发布 Win11 Beta Build 26320.10269 预览版：支持实时字幕盲文显示、新增 OOBE 辅助设置",
+   "summary": "IT之家 12 月 15 日消息，微软昨天（12 月 14 日）发布博文，邀请 Beta 与 Experimental（Future Platforms）频道的 Windows Insider 项目成员，测试适用于 W…",
+   "body": "IT之家 12 月 15 日消息，微软昨天（12 月 14 日）发布博文，邀请 Beta 与 Experimental（Future Platforms）频道的 Windows Insider 项目成员，测试适用于 Windows 11 的多版本预览版更新。 本次推送的版本分别为： Beta 通道（26H2）：Build 26320.10269 Beta 通道（26H1）：Build 28020.3804 Experimental（Future Platforms）通道：Build 29728.1002 此外，微软宣布从 2027 年 1 月初开始，Windows Insider 预览版将仅支持 UEFI 固件， 使用 Legacy BIOS（包括 Hyper-V Generation 1 虚拟机）的设备将不再获得新预览版推送，且新预览版无法在这类设备上启动。 用户可通过「系统信息（msinfo32）」查看「BIOS 模式」确认设备是否受影响，需使用 UEFI 固件设备或 Generation 2 虚拟机继续参与预览测试。该变更仅适用于未来的 Windows 预览版本，已正式发布的 Windows 版本不受影响。 IT之家附 Windows 11 各版本改进进展如下： 1、Beta 通道（26H2）Build 26320.10269 更新内容： 实时字幕新增盲文显示支持 ：听障盲…",
+   "url": "https://www.ithome.com/1/041/824.htm",
+   "source": "IT之家",
+   "category": "行业动态",
+   "image": "",
+   "time": "2026-12-15T06:48+08:00"
+  },
+  {
+   "id": "78e822b168b7",
+   "title": "iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴",
+   "summary": "IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新， 苹果面向中国…",
+   "body": "IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新， 苹果面向中国 iPhone、iPad 和 Mac 用户带来首批 Apple 智能体验。 Apple 智能的首批核心功能现已面向中国用户推出，旨在提升 iPhone、iPad 和 Mac 的使用体验。 苹果官方表示：Apple 智能深度整合于用户日常使用的各种 App 与体验中，助力用户轻松书写、表达自我，并高效处理各项事务。 首批功能涵盖实时翻译、写作工具、视觉智能、照片消除工具、智绘表情、自然语言搜索和回忆影片等日常场景。 此外，Apple 与阿里巴巴达成合作， 在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Siri、写作工具以及视觉智能中使用阿里巴巴的千问 ，包括文本与图像理解相关功能。 写作工具可帮助用户改写、校对和总结输入的文本 Apple 与阿里巴巴达成合作，在部分 Apple 智能体验中加入对千问的支持，让中国用户能直接在 Siri、写作工具以及视觉智能中使用千问功能。 以下是 Apple 在支持的设备上向中国用户提供的首批功能： 实时翻译 功能帮助用户在发送信息或交谈时跨特定语言进行交流，并无缝整合在信息、FaceTime 通话和电话 app…",
+   "url": "https://www.ithome.com/1/041/823.htm",
+   "source": "IT之家",
+   "category": "手机数码",
+   "image": "https://img.ithome.com/newsuploadfiles/2026/12/f2210361-df15-43e1-ab11-79e23fcde916.jpg?x-bce-process=image/format,f_auto",
+   "time": "2026-12-15T06:00+08:00"
+  },
+  {
+   "id": "500e43310b3d",
+   "title": "苹果 iOS / iPadOS 27.3 发布：Apple 智能中国首秀，增强 iPhone Duo",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果…",
+   "body": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 图源： @Kille IT之家附上本次更新内容如下： 本更新在中国境内推出了由 Apple 智能提供支持的初代核心功能。本更新还包括 Safari 浏览器中的“竖排标签页”和“自适应深色模式”、针对 iPhone Duo 的增强功能，以及适用于 iPhone 的其他功能、错误修复和安全更新。 附 iOS / iPadOS 27 发布历史： 2026-12-08：iOS 27.3 RC (24C65) 2026-11-17：iOS 27.3 Beta 2 (24C5049d) 2026-11-10：iOS 27.2.1 (24B156) 2026-10-27：iOS 27.2 (24B91020) 2026-10-27：iOS 27.2 (24B119) 2026-10-20：iOS 27.2 RC (24B115) 2026-10-14：iOS 27.2 Beta 4 (24B5110a) 2026-10-06：iOS 27.2 Beta 3 (24B5099f) 20…",
+   "url": "https://www.ithome.com/1/041/820.htm",
+   "source": "IT之家",
+   "category": "手机数码",
+   "image": "https://img.ithome.com/newsuploadfiles/2022/4/415e6b6f-de4b-468d-be0e-b92e95688ee8.jpg?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,t_100,g_7,y_14,x_14,a_0",
+   "time": "2026-12-15T02:25+08:00"
+  },
+  {
+   "id": "0788bbb923e7",
+   "title": "苹果 watchOS 27.3 正式版发布",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服…",
+   "body": "IT之家 12 月 15 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 更新（内部版本号：24S310），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 watchOS 27 发布历史： 2026-12-08：watchOS 27.3 RC (24S309) 2026-12-01：watchOS 27.3 Beta 3 (24S5304a) 2026-11-17：watchOS 27.3 Beta 2 (24S5296d) 2026-11-10：watchOS 27.2.1 (24S132) 2026-10-27：watchOS 27.2 (24S118) 2026-10-20：watchOS 27.2 RC (24S116) 2026-10-14：watchOS 27.2 Beta 4 (24S5112a) 2026-10-06：watchOS 27.2 Beta 3 (24S5101f) 2026-09-29：watchOS 27.0.1 (24R365) 2026-09-22：watchOS 27.2 Beta 2 (24S5091f) 2026-09-17：wat…",
+   "url": "https://www.ithome.com/1/041/819.htm",
+   "source": "IT之家",
+   "category": "行业动态",
+   "image": "https://img.ithome.com/newsuploadfiles/2022/4/8bd386fb-ecc7-474d-bd95-4c69ba122e7a.jpg?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,g_7,x_14,y_14,a_0,t_100",
+   "time": "2026-12-15T02:24+08:00"
+  },
+  {
+   "id": "e4fff1fccbe6",
+   "title": "苹果 visionOS 27.3 正式版发布",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 更新（内部版本号：24N311），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服…",
+   "body": "IT之家 12 月 15 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 更新（内部版本号：24N311），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-08：visionOS 27.3 RC (24N310) 2026-12-01：visionOS 27.3 Beta 3 (24N5307a) 2026-11-17：visionOS 27.3 Beta 2 (24N5298d) 2026-11-10：visionOS 27.2.1 (24N124) 2026-10-27：visionOS 27.2 (24N120) 2026-10-20：visionOS 27.2 RC (24N118) 2026-10-14：visionOS 27.2 Beta 4 (24N5114a) 2026-10-06：visionOS 27.2 Beta 3 (24N5103f) 2026-09-29：visionOS 27.0.1 (24M372) 2026-09-22：visionOS 27.2 Beta 2 (24N5093f) 202…",
+   "url": "https://www.ithome.com/1/041/818.htm",
+   "source": "IT之家",
+   "category": "行业动态",
+   "image": "https://img.ithome.com/newsuploadfiles/2024/2/0a176a39-e916-49c8-ba8b-1241019bd125.jpg?x-bce-process=image/format,f_auto",
+   "time": "2026-12-15T02:24+08:00"
+  },
+  {
+   "id": "19cfc4a4286d",
+   "title": "苹果 macOS 27.3 正式版发布",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，…",
+   "body": "IT之家 12 月 15 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 更新（内部版本号：26C62），本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史： 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 (26C5056a) 2026-11-17：macOS 27.3 Beta 2 (26C5047e) 2026-10-27：macOS 27.2 (26B123) 2026-10-20：macOS 27.2 RC (26B118) 2026-10-14：macOS 27.2 Beta 4 (26B5112a) 2026-10-06：macOS 27.2 Beta 3 (26B5101f) 2026-09-29：macOS 27.0.1 (26A434) 2026-09-22：macOS 27.2 Beta 2 (26B5091g) 2026-09-17：macOS 27.2 Beta (26B5086k) 2026-09-15：macOS 27.0 (26A428) 2026-09-10…",
+   "url": "https://www.ithome.com/1/041/817.htm",
+   "source": "IT之家",
+   "category": "手机数码",
+   "image": "https://img.ithome.com/newsuploadfiles/2022/4/43319a24-e228-40a9-9047-44c5a77893d4.jpg?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,g_7,x_14,y_14,a_0,t_100",
+   "time": "2026-12-15T02:24+08:00"
+  },
+  {
+   "id": "4b4293de57a9",
+   "title": "苹果 iPadOS 27.3 正式版发布",
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 iPad 用户推送了 iPadOS 27.3 更新，本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新…",
+   "body": "IT之家 12 月 15 日消息，苹果今日向 iPad 用户推送了 iPadOS 27.3 更新，本次更新距离上次发布正式版间隔 35 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 27 发布历史： 2026-12-08：iOS 27.3 RC (24C65) 2026-11-17：iOS 27.3 Beta 2 (24C5049d) 2026-11-10：iOS 27.2.1 (24B156) 2026-10-27：iOS 27.2 (24B91020) 2026-10-27：iOS 27.2 (24B119) 2026-10-20：iOS 27.2 RC (24B115) 2026-10-14：iOS 27.2 Beta 4 (24B5110a) 2026-10-06：iOS 27.2 Beta 3 (24B5099f) 2026-09-29：iOS 27.0.1 (24A446) 2026-09-22：iOS 27.2 Beta 2 (24B5089g) 2026-09-17：iOS 27.2 Beta (24B5084k) 2026-09-15：iOS 27.0 (24A437) 2026-09-01：iOS 2…",
+   "url": "https://www.ithome.com/1/041/816.htm",
+   "source": "IT之家",
+   "category": "手机数码",
+   "image": "https://img.ithome.com/img/thumb/ca871c5e-bb17-4c7c-9ead-0ed81a4aa80e.png?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,g_7,x_14,y_14,a_0,t_100",
+   "time": "2026-12-15T02:24+08:00"
+  }
+ ]
+}
