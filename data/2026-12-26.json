@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "digest": "当天共收录 55 条新闻，主要集中在：手机数码 24 条、大模型 21 条、芯片硬件 5 条。",
+ "digest": "当天共收录 59 条新闻，主要集中在：大模型 25 条、手机数码 24 条、芯片硬件 5 条。",
  "articles": [
   {
    "id": "87153937598f",
@@ -78,6 +78,17 @@
    "category": "手机数码",
    "image": "https://img.ithome.com/newsuploadfiles/2026/12/5c8fd350-6ae3-4c04-ae12-666266967a26.jpg",
    "time": "2026-12-26T21:54+08:00"
+  },
+  {
+   "id": "91e4af790948",
+   "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+   "summary": "一场AI之外的创业潮，已悄然展开",
+   "body": "一场AI之外的创业潮，已悄然展开",
+   "url": "https://www.qbitai.com/2026/12/519737.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-26T21:50+08:00"
   },
   {
    "id": "49c46c6cff96",
@@ -166,6 +177,17 @@
    "category": "芯片硬件",
    "image": "https://img14.360buyimg.com/pop/jfs/t1/605803/30/4630/73112/6b2093cdF040345cc/00833203201f1872.jpg",
    "time": "2026-12-26T20:07+08:00"
+  },
+  {
+   "id": "c925bd0f3222",
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+   "body": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+   "url": "https://www.qbitai.com/2026/12/519715.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-26T19:41+08:00"
   },
   {
    "id": "5c0d30feb311",
@@ -276,6 +298,28 @@
    "category": "手机数码",
    "image": "https://img.ithome.com/newsuploadfiles/2026/12/e8ed36fd-ec09-4e4b-92f0-e8b03cb53bdd.jpg",
    "time": "2026-12-26T17:17+08:00"
+  },
+  {
+   "id": "3fff20c03745",
+   "title": "OpenAI要办学校了，年薪270万招六边形校长",
+   "summary": "OpenAI要办学校了。",
+   "body": "OpenAI要办学校了。",
+   "url": "https://www.qbitai.com/2026/12/519708.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-26T14:43+08:00"
+  },
+  {
+   "id": "a42a2743e11d",
+   "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+   "summary": "AI的数据供给，也要拼工业化",
+   "body": "AI的数据供给，也要拼工业化",
+   "url": "https://www.qbitai.com/2026/12/519693.html",
+   "source": "量子位",
+   "category": "大模型",
+   "image": "",
+   "time": "2026-12-26T14:40+08:00"
   },
   {
    "id": "2dd57b3e56cf",
